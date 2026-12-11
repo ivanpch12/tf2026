@@ -1,0 +1,6 @@
+.terraform.lock.hcl
+.terraform/terraform.tfstate
+.terraform/providers/registry.terraform.io/hashicorp/azurerm/5.16.0/darwin_arm64/LICENSE.txt
+.terraform/providers/registry.terraform.io/hashicorp/azurerm/5.16.0/darwin_arm64/terraform-provider-azurerm_v5.16.0_x5
+.terraform/providers/registry.terraform.io/hashicorp/random/3.9.1/darwin_arm64/LICENSE.txt
+.terraform/providers/registry.terraform.io/hashicorp/random/3.9.1/darwin_arm64/terraform-provider-random_v3.9.1_x5
